@@ -4,6 +4,36 @@
 
 ## Tiếng Việt
 
+### 1.1.0 · 01/01/2027
+
+#### Soạn thảo và chọn nội dung
+
+- Bấm vào ảnh, Shape, Icon, SmartArt, biểu đồ hoặc ảnh chụp màn hình đã chèn. Khi khung chọn hiện ra, nhấn **Delete** hoặc **Backspace** để xóa riêng đối tượng. Dùng **Ctrl+Z** để hoàn tác.
+- Giữ phím sau khi xóa đối tượng sẽ không tiếp tục xóa chữ bên cạnh. Phím xóa trong ô tìm kiếm hoặc hộp nhập vẫn tác động đến ô đó. Chế độ chỉ đọc và đoạn bị khóa được bảo vệ.
+- Di chuột vào khoảng trống bên trái dòng văn bản trên trang. Khi mũi tên hướng sang phải, bấm một lần để chọn dòng đang hiển thị, kể cả khi đoạn văn tự xuống dòng.
+- Bấm ở lề trái ngang một hàng bảng để chọn các ô của hàng. Ô trải qua nhiều hàng được đánh dấu khi giao với hàng bạn chọn. Bấm trong nội dung ô vẫn cho phép đặt con trỏ.
+
+#### Phone Link trên Windows
+
+- Dùng trình duyệt điện thoại để viết tiếp ở cuối cảnh đang mở. Quét mã QR hoặc nhập địa chỉ, sau đó nhập mã 8 chữ số trong 5 phút. Mỗi phiên nhận một điện thoại.
+- Khi bạn ngừng gõ hoặc chọn **Đồng bộ ngay**, ứng dụng gửi nội dung của phiên. Chờ bộ gõ hoàn thành trước khi gửi. Sửa hoặc xóa chữ trên điện thoại sẽ cập nhật phần vừa gửi. Gửi lại cùng một thay đổi không chèn thêm bản trùng.
+- Dùng Wi-Fi / LAN trên mạng tin cậy. Kết nối HTTP nội bộ không mã hóa. Để dùng mạng khác hoặc 4G/5G, kết nối cả hai thiết bị vào cùng mạng Tailscale trước khi ghép nối.
+- Cửa sổ kết nối có hướng dẫn, kiểm tra Tailscale trên Windows, nút tải cho máy tính và mã QR tải cho điện thoại. Mã tải và mã ghép nối hiển thị riêng.
+- Bật hoặc tắt tự ngắt sau 30 phút không nhập. Đồng hồ trên hai thiết bị bắt đầu lại khi nhận thay đổi. Đánh dấu trang và ghi nhớ trình duyệt cá nhân để mở lại phần đã đồng bộ nếu vô tình đóng trang trong phiên.
+- Phiên kết thúc khi ngắt kết nối, đổi cảnh, chỉnh sửa trên máy tính hoặc đóng ứng dụng. Mỗi phiên hỗ trợ tối đa 32.000 ký tự và 2.000 dòng. Chữ chưa gửi có thể mất khi đóng trang. Trạng thái đã nhận trên máy tính vẫn yêu cầu lưu bản thảo nếu đang dùng chế độ thủ công.
+
+#### Cài đặt và giao diện
+
+- Trong **Tệp → Tùy chọn**, lưu riêng cho tệp, dùng thiết lập hiện tại làm mặc định ứng dụng hoặc bỏ thiết lập riêng để theo mặc định. Cấu hình lưu trên máy theo đường dẫn tệp hoặc mã dự án. Đổi tên hay chuyển tệp có thể cần chọn lại cấu hình.
+- Ghi nhớ ngôn ngữ, màu, chế độ sáng/xám/tối, phông chữ soạn thảo, phím tắt, thanh công cụ, mức thu phóng và tùy chọn điện thoại. Đặt lại có bước xác nhận và giữ nguyên nội dung truyện. Chế độ lưu, tài khoản và bản sao lưu được quản lý riêng.
+- Colorful 1 dùng bốn màu để phân nhóm công cụ. Colorful 2 gán màu riêng cho các khu vực viết, nhân vật, thế giới, dòng thời gian, quan hệ, ghi chú, ý tưởng, bảng thẻ và mục tiêu.
+- Hộp thoại lưu khi thoát theo màu của ứng dụng và phân biệt lưu chưa hoàn tất với tự động lưu đang tắt. Trang điện thoại cập nhật bảng màu theo máy tính. Hướng dẫn kết nối và lời nhắc đánh dấu trang có tiếng Việt, Anh, Nhật và Tây Ban Nha.
+- Khung media tự điều chỉnh theo mép phải của thước dọc khi thanh bên hoặc thước thay đổi.
+
+#### Cập nhật từ 1.0.0
+
+Lưu các tệp đang mở và sao lưu bản thảo quan trọng trước khi chạy bộ cài. Tiếp tục dùng định dạng `.nsdoc`. Sau khi cài, kiểm tra phiên bản **1.1.0** trong Trợ giúp. Tailscale chỉ cần thiết khi chọn chế độ khác mạng.
+
 **1.0.0 — Bản phát hành đầu tiên cho Windows**
 
 Phiên bản 1.0.0 tập hợp các tính năng đã phát triển trước khi công bố. Các số phiên bản dùng trong giai đoạn thử nghiệm nội bộ không được tính là các bản phát hành GitHub riêng.
@@ -131,7 +161,35 @@ Có trình quản lý để bật, tắt, cập nhật, gỡ và cài tiện íc
 
 ## English
 
-[Tiếng Việt ↑](#tiếng-việt) · [Project overview](README.md#english)
+### 1.1.0 · January 1, 2027
+
+#### Editing and selection
+
+- Click an inserted picture, shape, icon, SmartArt graphic, chart or screenshot. When the selection frame appears, press **Delete** or **Backspace** to remove just that object. Use **Ctrl+Z** to undo.
+- Holding the key after removing a graphic will not erase adjacent text. Editing a search field or another input leaves the graphic intact. Read-only documents and locked paragraphs remain protected.
+- Move into the left page margin until the arrow points right. Click once to select the visible line, including a single wrapped line within a paragraph.
+- Click beside a table row to select its cells. Cells spanning multiple rows are highlighted where they intersect the selected row. Clicking inside the cell text still places the caret.
+
+#### Phone Link for Windows
+
+- Continue writing at the end of the active scene from a phone browser. Scan the pairing QR code or enter the address, then enter the eight-digit code within five minutes. Each session accepts one phone.
+- Pause typing or choose **Sync now**. The phone waits for input composition to finish. Editing or deleting text updates the block written during the session. Retrying an acknowledged edit does not duplicate text.
+- Use Wi-Fi / LAN on a trusted network. Local HTTP is unencrypted. For different networks or mobile data, connect both devices to the same Tailscale network before pairing.
+- The connection panel includes a guide, Windows Tailscale detection, a PC download link and a separate mobile installation QR code.
+- Toggle the 30-minute idle timeout. Both countdowns restart upon receiving a change. Bookmark the page and remember your personal browser to restore synced text if you close the tab during the session.
+- Disconnecting, changing scenes, editing on the PC or closing the app ends the session. Each session supports up to 32,000 characters and 2,000 lines. Unsent changes may be lost when closing the page. In manual mode, save the manuscript on the PC after delivery.
+
+#### Preferences and appearance
+
+- In **File → Options**, save a file profile, set application defaults or remove a file override. Profiles are local to the computer and use the file path or project ID. Renamed or moved files may need their preferences reapplied.
+- Remember language, colors, light/gray/dark display, editor font, shortcuts, toolbar, zoom and phone options. Resetting profiles requires confirmation and preserves manuscript content. Save mode, accounts and backups are managed separately.
+- Colorful 1 groups tools into four colors. Colorful 2 assigns distinct colors to writing, characters, worldbuilding, timeline, relationships, notes, ideas, corkboard and goals.
+- The save prompt follows the application palette and distinguishes pending writes from disabled autosave. The phone page follows the desktop theme. Connection instructions and bookmark reminders are available in Vietnamese, English, Japanese and Spanish.
+- The media player adjusts to the vertical ruler when the sidebar or ruler changes.
+
+#### Upgrading from 1.0.0
+
+Save open documents and back up important work before running the installer. Keep using your `.nsdoc` files. Check for **1.1.0** under Help after installation. Tailscale is optional for local Wi-Fi.
 
 **1.0.0 — First Windows release**
 
